@@ -50,13 +50,13 @@ export default function AGB() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
-      <main className="max-w-3xl mx-auto px-4 sm:px-6 pt-28 pb-20">
+      <main className="min-w-0 max-w-3xl mx-auto px-4 sm:px-6 pt-28 pb-20">
         <Link href="/" className="inline-flex items-center gap-2 text-sm mb-8 hover:text-black transition-colors" style={{ color: '#5F6368' }}>
           <ArrowLeft size={16} />
           Zurück zur Startseite
         </Link>
 
-        <h1 className="text-4xl font-black mb-2" style={{ color: '#111', letterSpacing: '-0.03em' }}>
+        <h1 className="text-3xl sm:text-4xl font-black mb-2 break-words" style={{ color: '#111', letterSpacing: '-0.03em' }}>
           Allgemeine Geschäftsbedingungen
         </h1>
         <p className="mb-12" style={{ color: '#5F6368' }}>Pixzeria · Münir Gencer · Stand: Juni 2026</p>
@@ -65,7 +65,7 @@ export default function AGB() {
           {sections.map((s) => (
             <section key={s.title} className="p-6 rounded-2xl border" style={{ borderColor: '#E8E8E8' }}>
               <h2 className="font-bold text-base mb-3" style={{ color: '#111' }}>{s.title}</h2>
-              <p className="text-sm leading-relaxed" style={{ color: '#5F6368' }}>{s.text}</p>
+              <p className="text-sm leading-relaxed break-words" style={{ color: '#5F6368' }}>{s.text}</p>
             </section>
           ))}
           <p className="text-center text-sm" style={{ color: '#999' }}>

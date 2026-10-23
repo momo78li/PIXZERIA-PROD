@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { MessageCircle, ArrowRight, Mail } from "lucide-react";
 import PizzaIcon from "./pizza-icon";
 import { waLink } from "@/lib/whatsapp";
+import { useHomeSectionNavigation } from "@/hooks/use-home-section-navigation";
 
 const PixzeriaWordmark = () => (
   <span className="font-black tracking-tight text-2xl text-white" style={{ letterSpacing: '-0.03em' }}>
@@ -10,10 +11,7 @@ const PixzeriaWordmark = () => (
 );
 
 export default function Footer() {
-  const scrollTo = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 80, behavior: "smooth" });
-  };
+  const scrollTo = useHomeSectionNavigation();
 
   return (
     <footer style={{ background: '#111' }}>

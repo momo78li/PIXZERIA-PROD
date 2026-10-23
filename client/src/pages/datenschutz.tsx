@@ -7,13 +7,13 @@ export default function Datenschutz() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
-      <main className="max-w-3xl mx-auto px-4 sm:px-6 pt-28 pb-20">
+      <main className="min-w-0 max-w-3xl mx-auto px-4 sm:px-6 pt-28 pb-20">
         <Link href="/" className="inline-flex items-center gap-2 text-sm mb-8 hover:text-black transition-colors" style={{ color: '#5F6368' }}>
           <ArrowLeft size={16} />
           Zurück zur Startseite
         </Link>
 
-        <h1 className="text-4xl font-black mb-2" style={{ color: '#111', letterSpacing: '-0.03em' }}>Datenschutzerklärung</h1>
+        <h1 className="text-3xl sm:text-4xl font-black mb-2 break-words" style={{ color: '#111', letterSpacing: '-0.03em' }}>Datenschutzerklärung</h1>
         <p className="mb-12" style={{ color: '#5F6368' }}>Pixzeria · Münir Gencer · Stand: Juni 2026</p>
 
         <div className="flex flex-col gap-8">
