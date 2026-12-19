@@ -13,7 +13,7 @@ export default function StructuredData({ type = "ProfessionalService" }: Structu
       "description": "Professionelle Website erstellen lassen ab 999 € – zum Festpreis. Webdesign für Handwerker, Dienstleister und Unternehmen. Günstig, schnell, DSGVO-konform.",
       "url": "https://pixzeria.com",
       "email": "info@pixzeria.de",
-      "telephone": "+4917343943 43",
+      "telephone": "+491742434322",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Bachweg 22",

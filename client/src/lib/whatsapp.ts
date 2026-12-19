@@ -1,6 +1,6 @@
 // Number is split so bots cannot scrape it directly from source code.
 // It is only assembled at runtime in the browser.
-const _p = ["49", "173", "439", "4343"];
+const _p = ["49", "174", "243", "4322"];
 
 export function waLink(text?: string): string {
   const num = _p.join("");

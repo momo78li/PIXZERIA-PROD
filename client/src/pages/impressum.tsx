@@ -1,4 +1,4 @@
-import { ArrowLeft, Mail } from "lucide-react";
+import { ArrowLeft, Mail, Phone } from "lucide-react";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { Link } from "wouter";
@@ -38,6 +38,12 @@ export default function Impressum() {
                 <Mail size={14} style={{ color: '#E6007E' }} />
                 <a href="mailto:info@pixzeria.de" className="hover:underline" style={{ color: '#111' }}>
                   info@pixzeria.de
+                </a>
+              </div>
+              <div className="flex items-center gap-2">
+                <Phone size={14} style={{ color: '#E6007E' }} />
+                <a href={`tel:+${waDisplay().replace(/\D/g, "")}`} className="hover:underline" style={{ color: '#111' }}>
+                  Telefon: {waDisplay()}
                 </a>
               </div>
               <div className="flex items-center gap-2">
