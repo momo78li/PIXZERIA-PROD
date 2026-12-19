@@ -2,7 +2,18 @@
   "buildCommand": "vite build",
   "outputDirectory": "dist/public",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/sweetsweep",
+      "destination": "/sweetsweep/index.html"
+    },
+    {
+      "source": "/sweetsweep/",
+      "destination": "/sweetsweep/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
   ],
   "headers": [
     {

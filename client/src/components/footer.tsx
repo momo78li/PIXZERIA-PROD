@@ -101,6 +101,11 @@ export default function Footer() {
                   </button>
                 </li>
               ))}
+              <li>
+                <a href="/sweetsweep/" className="text-sm transition-colors hover:text-white" style={{ color: '#666' }}>
+                  Sweet Sweep (unser iPhone-Spiel)
+                </a>
+              </li>
             </ul>
           </div>
 
