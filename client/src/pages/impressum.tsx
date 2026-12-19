@@ -15,7 +15,7 @@ export default function Impressum() {
         </Link>
 
         <h1 className="text-4xl font-black mb-2" style={{ color: '#111', letterSpacing: '-0.03em' }}>Impressum</h1>
-        <p className="mb-12" style={{ color: '#5F6368' }}>Angaben gemäß § 5 TMG</p>
+        <p className="mb-12" style={{ color: '#5F6368' }}>Angaben gemäß § 5 DDG</p>
 
         <div className="flex flex-col gap-8">
 
@@ -63,7 +63,7 @@ export default function Impressum() {
           </section>
 
           <section className="p-6 rounded-2xl border" style={{ borderColor: '#E8E8E8' }}>
-            <h2 className="font-bold text-lg mb-4" style={{ color: '#111' }}>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+            <h2 className="font-bold text-lg mb-4" style={{ color: '#111' }}>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
             <div className="text-sm leading-relaxed" style={{ color: '#333' }}>
               <p>Münir Gencer</p>
               <p>Bachweg 22</p>
@@ -76,7 +76,7 @@ export default function Impressum() {
             <div className="flex flex-col gap-5 text-sm leading-relaxed" style={{ color: '#5F6368' }}>
               <div>
                 <p className="font-semibold mb-1" style={{ color: '#111' }}>Haftung für Inhalte</p>
-                <p>Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.</p>
+                <p>Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.</p>
               </div>
               <div>
                 <p className="font-semibold mb-1" style={{ color: '#111' }}>Haftung für Links</p>
