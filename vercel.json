@@ -3,6 +3,26 @@
   "outputDirectory": "dist/public",
   "rewrites": [
     {
+      "source": "/sweetsweep/datenschutz",
+      "destination": "/sweetsweep/datenschutz.html"
+    },
+    {
+      "source": "/sweetsweep/privacy",
+      "destination": "/sweetsweep/privacy.html"
+    },
+    {
+      "source": "/sweetsweep/support",
+      "destination": "/sweetsweep/support.html"
+    },
+    {
+      "source": "/sweetsweep/help",
+      "destination": "/sweetsweep/help.html"
+    },
+    {
+      "source": "/sweetsweep/en",
+      "destination": "/sweetsweep/en.html"
+    },
+    {
       "source": "/sweetsweep",
       "destination": "/sweetsweep/index.html"
     },
