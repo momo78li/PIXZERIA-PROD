@@ -31,6 +31,18 @@
       "destination": "/sweetsweep/index.html"
     },
     {
+      "source": "/kappo/datenschutz",
+      "destination": "/kappo/datenschutz.html"
+    },
+    {
+      "source": "/kappo/privacy",
+      "destination": "/kappo/privacy.html"
+    },
+    {
+      "source": "/kappo/support",
+      "destination": "/kappo/support.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
