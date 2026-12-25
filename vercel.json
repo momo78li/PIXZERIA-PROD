@@ -43,6 +43,18 @@
       "destination": "/kappo/support.html"
     },
     {
+      "source": "/kappo/en",
+      "destination": "/kappo/en.html"
+    },
+    {
+      "source": "/kappo",
+      "destination": "/kappo/index.html"
+    },
+    {
+      "source": "/kappo/",
+      "destination": "/kappo/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

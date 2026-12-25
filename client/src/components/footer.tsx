@@ -106,6 +106,11 @@ export default function Footer() {
                   Sweet Sweep (unser iPhone-Spiel)
                 </a>
               </li>
+              <li>
+                <a href="/kappo/" className="text-sm transition-colors hover:text-white" style={{ color: '#666' }}>
+                  KAPPO (unser Fadenrätsel)
+                </a>
+              </li>
             </ul>
           </div>
 
