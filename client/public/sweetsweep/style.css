@@ -21,6 +21,9 @@ a{color:#c2185b}a:hover{color:#E6007E}
 .btn.store{background:#111;color:#fff;box-shadow:0 8px 20px rgba(17,17,17,.18)}
 .btn.store span{display:block;font-size:11px;font-weight:600;opacity:.75;line-height:1}
 .btn.store b{display:block;line-height:1.15}
+.appstore{display:inline-block;flex:none;margin:14px 0;line-height:0}
+.appstore img{height:56px;width:auto}
+.foot .tm{flex-basis:100%;width:100%;margin:10px 0 0;font-size:11px;opacity:.8}
 .btn.soon{background:linear-gradient(180deg,#ff5fa2,#E6007E);color:#fff;box-shadow:0 8px 20px rgba(230,0,126,.28);cursor:default}
 .free{font-size:14px;color:#8a7380}
 .mascot{position:relative;text-align:center}
