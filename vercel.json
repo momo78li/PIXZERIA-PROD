@@ -19,6 +19,14 @@
       "destination": "/sweetsweep/help.html"
     },
     {
+      "source": "/sweetsweep/valentine",
+      "destination": "/sweetsweep/valentine.html"
+    },
+    {
+      "source": "/sweetsweep/valentinstag",
+      "destination": "/sweetsweep/valentinstag.html"
+    },
+    {
       "source": "/sweetsweep/en",
       "destination": "/sweetsweep/en.html"
     },
